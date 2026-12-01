@@ -1,25 +1,24 @@
 ; Auto-indent rules.
 ;
 ; Each pattern pairs a container node (`@indent`) with its closing
-; delimiter (`@end`) in the SAME match: lines between the opener and the
-; `@end` token are indented one level, and the closing token dedents back
-; to the opener's line. A bare `@end` with no `@indent` in the match does
-; nothing, which is why the delimiter must be captured inside the node.
+; delimiter (`@end`) in the same match. Zed indents lines between the
+; opener and `@end` by one level, then dedents the closing token back to
+; the opener line. A bare `@end` without `@indent` does nothing, so the
+; pattern must capture the delimiter inside the node.
 
-; `end`-terminated constructs: fn / test / if / match / cond / for /
-; while / loop / receive / struct / enum / builtin / protocol / impl /
-; extend.
-; `block` itself does not contain `end` — the parent construct does.
+; Constructs that end with `end` (fn, test, if, match, cond, for, while,
+; loop, receive, struct, enum, builtin, protocol, impl, extend).
+; The `block` node does not contain `end`. The parent construct does.
 (_ "end" @end) @indent
 
-; Parenthesised, bracketed, and braced constructs (parameters,
-; argument_list, list, map, struct_construction, enum_construction, ...).
+; Parenthesized, bracketed, and braced constructs (parameters,
+; argument_list, list, map, struct_construction, enum_construction).
 (_ "(" ")" @end) @indent
 (_ "[" "]" @end) @indent
 (_ "{" "}" @end) @indent
 (_ "<<" ">>" @end) @indent
 
-; Angle-bracketed type argument / parameter lists. Matched by node type
-; so `<` / `>` comparison operators are never treated as indents.
+; Angle-bracketed type argument and parameter lists. Match by node type
+; so `<` and `>` comparison operators never trigger an indent.
 (type_arguments ">" @end) @indent
 (type_parameters ">" @end) @indent
