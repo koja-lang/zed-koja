@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Updated to tree-sitter-koja 0.6.1.
+
 ### Fixed
 
 - ALL_CAPS enum variants (`HTTP1_0`, `HTTP1_1`, `HTTP2`) highlight as constructors in declarations, expressions, and patterns.
