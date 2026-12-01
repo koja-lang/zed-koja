@@ -1,7 +1,7 @@
 id = "koja"
 name = "Koja"
 description = "Syntax highlighting and language-server support for the Koja programming language."
-version = "0.6.0"
+version = "0.6.1"
 authors = ["Henry Popp <hello@hpopp.dev>"]
 schema_version = 1
 
