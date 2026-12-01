@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+
+- ALL_CAPS enum variants (`HTTP1_0`, `HTTP1_1`, `HTTP2`) highlight as constructors in declarations, expressions, and patterns.
+- ALL_CAPS types (`struct URI`, `HTTP.Version`), declaration owners (`enum IO.Error`), static method receivers (`IO.puts`), and enum pattern qualifiers (`HTTP.Version.HTTP1_0`) highlight as types.
+- Single-letter type parameters (`T`, `E`) highlight as type parameters and types. Bare and declared ALL_CAPS constants (`MAX_SIZE`, `const Duration.ZERO`) stay constants.
+
 ## [0.6.0] - 2026-09-21
 
 ### Added
@@ -65,6 +73,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Initial release.
 
+[unreleased]: https://github.com/koja-lang/zed-koja/compare/v0.6.0...HEAD
 [0.6.0]: https://github.com/koja-lang/zed-koja/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/koja-lang/zed-koja/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/koja-lang/zed-koja/compare/v0.3.0...v0.4.0
