@@ -1,7 +1,6 @@
 ; Language injections.
 ;
-; Currently we only inject for `@doc` annotations whose value is a
-; multiline string — those are conventionally Markdown documentation.
+; Inject Markdown into `@doc` annotations that use a multiline string.
 
 (annotation
   name: (identifier) @_name
