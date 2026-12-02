@@ -3,6 +3,7 @@ name = "Koja"
 description = "Syntax highlighting and language-server support for the Koja programming language."
 version = "0.6.1"
 authors = ["Henry Popp <hello@hpopp.dev>"]
+repository = "https://github.com/koja-lang/zed-koja"
 schema_version = 1
 
 # Pinned to the tree-sitter-koja v0.6.1 release.
