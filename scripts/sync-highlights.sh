@@ -10,9 +10,14 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 manifest="$repo_root/extension.toml"
 dest="$repo_root/languages/koja/highlights.scm"
 
-# Pull the pinned grammar repository and commit from [grammars.koja] in extension.toml.
-repository="$(sed -n 's/^repository[[:space:]]*=[[:space:]]*"\(.*\)"/\1/p' "$manifest" | head -n1)"
-commit="$(sed -n 's/^commit[[:space:]]*=[[:space:]]*"\(.*\)"/\1/p' "$manifest" | head -n1)"
+# Print the value of a key under [grammars.koja]. The top-level `repository`
+# key names this extension, not the grammar.
+grammar_value() {
+  sed -n "/^\[grammars\.koja\]/,/^\[/s/^$1[[:space:]]*=[[:space:]]*\"\(.*\)\"/\1/p" "$manifest"
+}
+
+repository="$(grammar_value repository)"
+commit="$(grammar_value commit)"
 
 if [[ -z "$repository" || -z "$commit" ]]; then
   echo "Failed to read grammar repository or commit from $manifest" >&2

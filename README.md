@@ -4,13 +4,17 @@
 [![GitHub Release](https://img.shields.io/github/v/release/koja-lang/zed-koja)](https://github.com/koja-lang/zed-koja/releases)
 [![Last Updated](https://img.shields.io/github/last-commit/koja-lang/zed-koja.svg)](https://github.com/koja-lang/zed-koja/commits/main)
 
-A [Zed](https://zed.dev) extension for the [Koja programming language](https://github.com/koja-lang/koja).
+A [Zed](https://zed.dev) extension for the [Koja programming language](https://kojalang.org).
 
 ## Getting started
 
-**1. Install the language server.** The extension looks up `koja-lsp` on your `$PATH`.
+**1. Install Koja.** The extension looks up `koja-lsp` on your `$PATH`. The install script puts it there with the `koja` compiler:
 
-- If you installed Koja with [asdf](https://github.com/koja-lang/asdf-koja), you already have it. Every install puts `koja-lsp` alongside the `koja` compiler on your `$PATH`.
+```sh
+curl -fsSL https://get.kojalang.org | sh
+```
+
+- For Homebrew or asdf, see the [installation guide](https://kojalang.org/install/). Every prebuilt install includes a `koja-lsp` that matches the compiler.
 - If you build Koja from source, install the server from the [Koja workspace](https://github.com/koja-lang/koja):
 
   ```sh
