@@ -34,8 +34,8 @@ impl zed::Extension for KojaExtension {
             .or_else(|| worktree.which(LSP_NAME))
             .ok_or_else(|| {
                 format!(
-                    "could not find `{LSP_NAME}` on $PATH. Install Koja with asdf \
-                     (https://github.com/koja-lang/asdf-koja), which ships `{LSP_NAME}` \
+                    "could not find `{LSP_NAME}` on $PATH. Install Koja \
+                     (https://kojalang.org/install/), which ships `{LSP_NAME}` \
                      with the compiler, or set `lsp.koja-lsp.binary.path` in your \
                      Zed settings."
                 )

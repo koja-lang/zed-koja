@@ -1,15 +1,15 @@
 id = "koja"
 name = "Koja"
 description = "Syntax highlighting and language-server support for the Koja programming language."
-version = "0.6.1"
+version = "0.6.2"
 authors = ["Henry Popp <hello@hpopp.dev>"]
 repository = "https://github.com/koja-lang/zed-koja"
 schema_version = 1
 
-# Pinned to the tree-sitter-koja v0.6.1 release.
+# Pinned to the tree-sitter-koja v0.6.2 release.
 [grammars.koja]
 repository = "https://github.com/koja-lang/tree-sitter-koja"
-commit = "1b13a1551f0298d9197bc5b40156f5521fb4b51b"
+commit = "0ddd2eb49e400af24fd46fa03886dfe9389189c6"
 
 [language_servers.koja-lsp]
 name = "Koja LSP"
