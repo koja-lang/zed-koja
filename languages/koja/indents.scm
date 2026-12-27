@@ -6,8 +6,8 @@
 ; the opener line. A bare `@end` without `@indent` does nothing, so the
 ; pattern must capture the delimiter inside the node.
 
-; Constructs that end with `end` (fn, test, if, match, cond, for, while,
-; loop, receive, struct, enum, builtin, protocol, impl, extend).
+; Constructs that end with `end` (def, fn, rescue, test, if, match, cond,
+; for, while, loop, receive, struct, enum, builtin, protocol, impl, extend).
 ; The `block` node does not contain `end`. The parent construct does.
 (_ "end" @end) @indent
 
