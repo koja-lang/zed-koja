@@ -31,20 +31,17 @@
   target: (_) @name) @item
 
 (function_declaration
-  "fn" @context
-  name: (_) @name) @item
-
-(priv_function
-  "priv" @context
-  "fn" @context
+  "priv"? @context
+  "def" @context
   name: (_) @name) @item
 
 (extern_function_declaration
-  "fn" @context
+  "priv"? @context
+  "def" @context
   name: (_) @name) @item
 
 (protocol_method
-  "fn" @context
+  "def" @context
   name: (_) @name) @item
 
 (test_declaration

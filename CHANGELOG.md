@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.0] - 2026-12-27
+
+### Added
+
+- Highlighting, outline entries, bracket matching, and auto-indent for the `def` keyword, which declares a function in Koja 0.22.
+- Bracket matching and auto-indent for a `rescue` handler, which closes with `end` in Koja 0.22.
+
+### Changed
+
+- **Breaking change.** Updated to tree-sitter-koja 0.7.0, which parses the Koja 0.22 forms of a closure (`fn x -> x + 1 end`), a function type (`(Int -> Int ! ParseError)`), and a `rescue` handler. The forms that Koja 0.22 removed, such as `fn name(...)` and `fn (Int) -> Int`, no longer parse.
+- The outline shows a function as `def name`, and a private function as `priv def name`.
+
+### Removed
+
+- Highlighting for the `%=` operator, which is not Koja syntax.
+
 ## [0.6.2] - 2026-12-16
 
 ### Changed
@@ -87,6 +103,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Initial release.
 
+[0.7.0]: https://github.com/koja-lang/zed-koja/compare/v0.6.2...v0.7.0
 [0.6.2]: https://github.com/koja-lang/zed-koja/compare/v0.6.1...v0.6.2
 [0.6.1]: https://github.com/koja-lang/zed-koja/compare/v0.6.0...v0.6.1
 [0.6.0]: https://github.com/koja-lang/zed-koja/compare/v0.5.0...v0.6.0
